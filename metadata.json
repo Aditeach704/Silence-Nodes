@@ -1,0 +1,8 @@
+{
+  "name": "Silence Nodes 2",
+  "description": "SilenceNodes cloud infrastructure — Game servers, VPS, AI hosting, web hosting, bot hosting, domains, and global Asia-Pacific locations launching 4 April 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
